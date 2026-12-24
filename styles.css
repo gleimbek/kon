@@ -359,3 +359,30 @@ footer {
         animation: slide 40s linear infinite;
     }
 }
+
+/* Menu en celular: logo y nombre arriba, enlaces en una fila debajo */
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 16px;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    nav img {
+        max-width: 64px;
+        margin-right: 0;
+    }
+    .nav-links {
+        flex: 0 0 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+        gap: 4px 18px;
+    }
+    .nav-links li {
+        margin: 6px 0;
+    }
+}
